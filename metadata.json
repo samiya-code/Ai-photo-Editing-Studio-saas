@@ -1,0 +1,6 @@
+{
+  "name": "Lumina AI Photo Studio",
+  "description": "Next-generation AI photo and fashion editing SaaS platform featuring face analysis, beauty retouching, fashion try-on, hair and beard styling, and creative studio tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
